@@ -1,16 +1,55 @@
-## Hi there 👋
+# Gabriel Basoli
 
-<!--
-**gabrielbasoli/gabrielbasoli** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Cybersecurity Student | SOC & Blue Team | Networking
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am a Cybersecurity student at UniFil, Brazil, transitioning from a background in Dentistry to Information Technology.
+
+Currently developing technical skills in network security, threat detection, security operations and incident response.
+
+## Education
+
+- Cybersecurity — UniFil (In progress)
+- Bachelor's Degree in Dentistry — Universidade Positivo
+
+## Certifications & Courses
+
+- Cisco — Introduction to Cybersecurity
+- Cisco — Networking Basics
+- Cisco — Junior Cybersecurity Analyst Career Path (In progress)
+
+## Technical Knowledge
+
+- TCP/IP and OSI Models
+- IPv4 and IPv6
+- TCP and UDP
+- DNS, DHCP and ARP
+- Routing and Switching Fundamentals
+- Network Traffic Analysis
+- Cybersecurity Fundamentals
+
+## Tools
+
+- Wireshark
+- Cisco Packet Tracer
+
+## Current Learning Goals
+
+- Security Operations Center (SOC)
+- Blue Team Operations
+- Linux Fundamentals
+- SIEM and Log Analysis
+- Threat Detection and Incident Response
+
+## Projects
+
+Practical cybersecurity and networking labs coming soon.
+
+## Connect with Me
+
+- [LinkedIn](https://www.linkedin.com/in/gabriel-basoli-332123312/)
+
+---
+
+Building my cybersecurity career through continuous learning and hands-on experience.
