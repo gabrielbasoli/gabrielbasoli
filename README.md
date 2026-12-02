@@ -61,6 +61,15 @@ Currently developing technical skills in network security, threat detection, sec
 
 [View Project](https://github.com/gabrielbasoli/network-security-hardening)
 
+### Network Troubleshooting — ICMP, IPv4 & IPv6
+- IPv4 and IPv6 connectivity troubleshooting
+- ICMP, ICMPv6, Ping and Traceroute
+- Default gateway and IP addressing configuration
+- Cisco IOS interface and routing table analysis
+- Root cause analysis and connectivity restoration
+- Cisco Packet Tracer
+
+[View Project](https://github.com/gabrielbasoli/network-troubleshooting-icmp-ipv4-ipv6)
 
 ## Connect with Me
 
