@@ -44,7 +44,23 @@ Currently developing technical skills in network security, threat detection, sec
 
 ## Projects
 
-Practical cybersecurity and networking labs coming soon.
+### Network Routing & Packet Analysis
+- IPv4 addressing and routing
+- ARP, ICMP, MAC addresses and TTL
+- Network troubleshooting and packet analysis
+- Cisco Packet Tracer
+
+[View Project](https://github.com/gabrielbasoli/network-routing-packet-analysis)
+
+### Network Security Hardening — SSH & ACL
+- Cisco IOS security hardening
+- SSH, Telnet and RSA
+- Access Control Lists (ACLs)
+- TCP Three-Way Handshake
+- Encrypted packet analysis
+
+[View Project](https://github.com/gabrielbasoli/network-security-hardening)
+
 
 ## Connect with Me
 
