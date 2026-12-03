@@ -15,9 +15,10 @@ Currently developing technical skills in network security, threat detection, sec
 
 ## Certifications & Courses
 
-- Cisco — Introduction to Cybersecurity
-- Cisco — Networking Basics
-- Cisco — Junior Cybersecurity Analyst Career Path (In progress)
+- Cisco – [Introduction to Cybersecurity](https://www.credly.com/badges/b4594355-e0a1-46f1-80d6-32a596ab3ab8/public_url)
+- Cisco – [Networking Basics](https://www.credly.com/badges/89babd97-89f6-46f2-9125-468de6ba2328/public_url)
+- Cisco – [Network Devices and Initial Configuration](https://www.credly.com/badges/3a73ccd9-6931-426b-bb55-98cb95547a8d/public_url)
+- Cisco – Junior Cybersecurity Analyst Career Path (In progress)
 
 ## Technical Knowledge
 
