@@ -23,11 +23,17 @@ Currently developing technical skills in network security, threat detection, sec
 ## Technical Knowledge
 
 - TCP/IP and OSI Models
-- IPv4 and IPv6
-- TCP and UDP
+- IPv4 and IPv6 Addressing
+- TCP and UDP Protocols
 - DNS, DHCP and ARP
+- ICMP and ICMPv6
 - Routing and Switching Fundamentals
-- Network Traffic Analysis
+- Cisco IOS and Network Device Configuration
+- Ethernet and MAC Address Tables
+- Network Troubleshooting
+- Network Traffic and Packet Analysis
+- SSH and Telnet
+- Access Control Lists (ACLs)
 - Cybersecurity Fundamentals
 
 ## Tools
